@@ -1,0 +1,14 @@
+# Windows/MinGW build files
+*.exe
+*.o
+*.obj
+*.out
+*.pdb
+*.log
+*.i
+*.s
+build/
+
+# Backup files
+*.bak
+*.tmp
